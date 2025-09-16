@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jouw Affiliate Winkel - Voorbeeld</title>
+  <style>
+    :root{--bg:#f7f7f8;--card:#fff;--accent:#0b74de}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:var(--bg);color:#111}
+    .container{max-width:980px;margin:32px auto;padding:16px}
+    header{display:flex;align-items:center;gap:12px}
+    header h1{margin:0;font-size:1.4rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .card{background:var(--card);padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    .title{font-weight:600;margin:8px 0}
+    .price{font-weight:700;margin-bottom:6px}
+    .cta{display:inline-block;padding:10px 12px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none}
+    footer{margin-top:26px;text-align:center;color:#666;font-size:0.9rem}
+    .note{background:#fff;padding:10px;border-radius:10px;margin-top:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="https://via.placeholder.com/60" alt="Logo" style="border-radius:10px">
+      <h1>Jouw Affiliate Winkel</h1>
+    </header>
+
+    <p class="note">Gebruik dit template om producten te tonen met jouw affiliate-links. Vervang de <code>#AFF_LINK</code> placeholders met jouw affiliate URL's (van Bol.com, Amazon, etc.). Dit is een statische site — je hebt geen creditcard nodig om deze te hosten op GitHub Pages.</p>
+
+    <div class="grid">
+
+      <!-- Product voorbeeld 1 -->
+      <article class="card">
+        <img src="https://via.placeholder.com/400x300?text=Product+1" alt="Product 1">
+        <div class="title">Productnaam 1</div>
+        <div class="price">€39,99</div>
+        <a class="cta" href="#AFF_LINK_PRODUCT_1" target="_blank" rel="noopener noreferrer">Bekijk / Koop</a>
+      </article>
+
+      <!-- Product voorbeeld 2 -->
+      <article class="card">
+        <img src="https://via.placeholder.com/400x300?text=Product+2" alt="Product 2">
+        <div class="title">Productnaam 2</div>
+        <div class="price">€24,50</div>
+        <a class="cta" href="#AFF_LINK_PRODUCT_2" target="_blank" rel="noopener noreferrer">Bekijk / Koop</a>
+      </article>
+
+      <!-- Product voorbeeld 3 -->
+      <article class="card">
+        <img src="https://via.placeholder.com/400x300?text=Product+3" alt="Product 3">
+        <div class="title">Productnaam 3</div>
+        <div class="price">€119,00</div>
+        <a class="cta" href="#AFF_LINK_PRODUCT_3" target="_blank" rel="noopener noreferrer">Bekijk / Koop</a>
+      </article>
+
+    </div>
+
+    <section class="note">
+      <h3>Stappen om live te gaan (zonder creditcard)</h3>
+      <ol>
+        <li>Maak een gratis GitHub-account (geen creditcard nodig).</li>
+        <li>Upload dit bestand als <code>index.html</code> in een nieuwe repository en activeer GitHub Pages — de site wordt publiek bereikbaar via <code>https://gebruikersnaam.github.io/reponame</code>.</li>
+        <li>Meld je aan bij affiliate-programma's (Bol.com Partnerprogramma, Amazon Associates, etc.). Voor uitbetaling heb je meestal alleen een bankrekening nodig — geen creditcard.</li>
+        <li>Vervang alle <code>#AFF_LINK_...</code> placeholders met jouw persoonlijke affiliate-URL's.</li>
+        <li>Promoot je pagina via Instagram, TikTok, Facebook, of betaalde advertenties wanneer je dat wilt.</li>
+      </ol>
+
+      <h3>Notities & tips</h3>
+      <ul>
+        <li>Als je wél producten direct wilt verkopen (checkout op jouw site) heb je een betaalprovider nodig (PayPal of Mollie). Voor uitbetalingen is meestal een bankrekening genoeg; soms moeten providers verificatie uitvoeren.</li>
+        <li>Gebruik korte, overtuigende productomschrijvingen en reviews — dat verhoogt conversie.</li>
+        <li>Houd rekening met de affiliate-regels van elk programma (disclosures, cookie-beleid, etc.).</li>
+      </ul>
+    </section>
+
+    <footer>Succes! Wil je dat ik dit template invul met echte producten en jouw affiliate-links, of dat ik het direct voor je publiceer op GitHub Pages?</footer>
+  </div>
+</body>
+</html>
